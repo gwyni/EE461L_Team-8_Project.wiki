@@ -3,7 +3,9 @@ Names: Chad Harthan, cmh5335
   Gwyneth Douglas, gkd286 
   Osama Iqbal, oi723 
   Kelly Wang, kaw4256
+
 Team Number: 8
+
 TA: Bibhartan Ja
 
 **Project Plan**
