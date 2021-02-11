@@ -32,19 +32,13 @@ User documentation
 Demonstrate test coverage (unit tests for the Javascript and Python codes)
 
 
-_5/3 -  Presentation_
-
-
 **Tools and Approach:**
 We plan to use Python flask to create the web application’s backend functionality, as well as render HTML pages. The backend portion of Python flask will allow us to connect to our databases and web servers.  The front end of Python flask helps create a simple and useful way for our users to interact with the hardware sets and datasets.  Once we have built our app, we will host it on Google cloud where it will then be available to anyone with the link.  We will use MongoDB nonSQL database systems to store information about projects, user login info and hardware set data.  
 
 **Team Norms:**
 	Our team has established norms for communication, project management and team conflict to help keep us on track and complete tasks.
-
 	For team communication, our current meeting plan is to hold two meetings every week to resolve any issues, discuss current progress, and plan for upcoming deadlines. These meetings will be held on Mondays from 3PM to 4PM and Thursdays from 3:30PM to 5PM through Zoom. In addition, we will also hold daily scrum meetings if we are nearing a project deadline. We also will use GroupMe as our direct way of asking each other questions and giving progress updates throughout the week. We will refer to the GitHub project cards for each individual member’s assigned tasks. For communication outside the team, Chad will correspond with our TA, and Gwyneth will correspond with our professor.
-
 	The team has two main tools for project management: a Google Drive and a GitHub repository. The Google Drive will store non-software deliverables that are being worked on,and , once these documents are completed, we will upload them to the wiki page of the repo.  GitHub will be the primary project management tool.  We will keep track of tasks with stories and manage them with “To Do”, “In Progress” and “Completed” categories.  The stories will include major overarching tasks, smaller assignments to complete those tasks and who is assigned to each assignment.
-
 	Our team created a way to handle any inter-team conflicts that could arise. A team member can miss one meeting without notifying the team. If a team member misses two meetings without notifying the team, then Chad will notify the TA and ask for ways to encourage the team member to attend.  If a team member misses more than two meetings without letting the team know, then Gwyneth will email the professor notifying him that this team member has consistently missed meetings.  In addition, any decision that the team is debating will be voted on and won by a simple majority.
 
 
