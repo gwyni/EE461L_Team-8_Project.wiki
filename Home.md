@@ -25,12 +25,11 @@ Second Deadline: 3/22
 
 _Checkpoint 3_
 
-Demonstrate how the app is scalable to add more hardware resources. Scalability should be discussed both the perspectives of both the database and web UI. Demonstrate how the look and feel of the app can be modified by stakeholders (such as background, or adding more text)
-Billing information feature. Users should be able to see how many credits have been used for the hardware resources
-User documentation
+First Deadline: 4/12
+	Although we haven’t created our application yet, by this primary deadline we want to be able to demonstrate the scalability of our app. After we’ve become more familiar with our tools it should be possible to show customizability as well. By this time we also want to have our billing information feature completed.
 
-Demonstrate test coverage (unit tests for the Javascript and Python codes)
-
+Second Deadline: 4/26
+By this time our project should be complete, and we will mostly be doing documentation related tasks: showing test coverage, adding user documentation, and any extra features.
 
 **Tools and Approach:**
 We plan to use Python flask to create the web application’s backend functionality, as well as render HTML pages. The backend portion of Python flask will allow us to connect to our databases and web servers.  The front end of Python flask helps create a simple and useful way for our users to interact with the hardware sets and datasets.  Once we have built our app, we will host it on Google cloud where it will then be available to anyone with the link.  We will use MongoDB nonSQL database systems to store information about projects, user login info and hardware set data.  
