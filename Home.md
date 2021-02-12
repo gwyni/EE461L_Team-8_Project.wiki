@@ -15,6 +15,9 @@ This team project for EE461L Software Engineering & Design Lab will implement va
 **Project Schedule:**
 Below shows how the team will be breaking down the work for the next two checkpoints as well as deadlines for completing smaller tasks. 
 
+**Features:**
+The features that we will implement are set as "To-Do" tasks in our user stories.
+
 _Checkpoint 2_
 
 First Deadline: 3/1
