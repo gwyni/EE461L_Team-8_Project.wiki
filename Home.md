@@ -13,7 +13,7 @@ TA: Bibhartan Ja
 This team project for EE461L Software Engineering & Design Lab will implement various tools and techniques to create a Proof of Concept for a web application, or app, for a Hardware-as-a-Services system. This Project Plan includes Features, Project Schedule, Tools and Approach, and Team Norms.
 
 **Features:**
-The features that we will implement are set as "To-Do" tasks in our user stories.
+The features that we will implement are set as "To-Do" tasks in the Projects tab.
 
 **Project Schedule:**
 Below shows how the team will be breaking down the work for the next two checkpoints as well as deadlines for completing smaller tasks. 
