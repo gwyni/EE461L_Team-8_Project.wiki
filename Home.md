@@ -20,7 +20,7 @@ Below shows how the team will be breaking down the work for the next two checkpo
 
 _Checkpoint 2_
 
-First Deadline: 3/22
+First Deadline: 3/29
 	By this date, we will have had labs on using databases and retrieving data from datasets.  Therefore, we will work on creating Jupyter notebooks for storing and retrieving data from mongoDB and retrieving at least 10 datasets from online.  The goal is to write all of the backend Python flask code for mongoDB and retrieving datasets before the 3/1 deadline and soon after the lab on writing frontend HTML.
 
 Second Deadline: 4/7
